@@ -1,0 +1,6 @@
+@FitnessAnalytics.API_HostAddress = http://localhost:5133
+
+GET {{FitnessAnalytics.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
